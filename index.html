@@ -3,307 +3,245 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#3B82F6">
-  <meta name="description" content="Nexus 幻境 —— 沉浸式 AI 角色扮演聊天应用。与鲜活的角色对话，拉上好友开一场群聊剧场。">
-  <title>Nexus 幻境 · 沉浸式 AI 角色扮演</title>
-  <link rel="icon" type="image/png" href="assets/logo.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="Nexus 幻境 —— 角色扮演陪伴 AI。与心仪的角色聊天，沉浸式角色扮演，24 小时温暖陪伴。">
+  <title>Nexus 幻境 · 角色扮演陪伴 AI</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- 顶部导航 -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
+  <!-- 顶部 -->
+  <header class="site-header">
+    <div class="header-inner">
       <a class="brand" href="#top" aria-label="Nexus">
-        <span class="brand-mark"><img src="assets/logo.png" alt="Nexus"></span>
-        <span class="brand-text">Nexus<em>幻境</em></span>
+        <img src="assets/logo.svg" alt="">
+        <span>Nexus<em>幻境</em></span>
       </a>
-
-      <nav class="nav-links" aria-label="主导航">
-        <a href="#features" data-i18n="nav.features">功能特性</a>
-        <a href="#showcase" data-i18n="nav.showcase">应用内</a>
-        <a href="#character" data-i18n="nav.characters">角色</a>
-        <a href="#download" data-i18n="nav.download">下载</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" data-lang="zh" class="active">中</button>
-          <button type="button" data-lang="en">EN</button>
-          <button type="button" data-lang="ja">日</button>
-        </div>
-        <a class="btn btn-primary btn-sm" href="#download" data-i18n="nav.cta">获取 App</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" class="active">中</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ja">日</button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- 首屏 -->
     <section class="hero">
-      <div class="hero-glow hero-glow-a"></div>
-      <div class="hero-glow hero-glow-b"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="eyebrow" data-i18n="hero.badge">AI 角色扮演 · 群聊互动</span>
-          <h1>
-            <span data-i18n="hero.title.1">遇见会回应的</span>
-            <span class="grad-text" data-i18n="hero.title.2">另一个世界</span>
-          </h1>
-          <p class="lead" data-i18n="hero.desc">沉浸式 AI 角色扮演聊天应用。与鲜活的角色对话，拉上好友开一场群聊剧场，让每一段故事都有回响。</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases/download/v2.6.0/Nexus-2.6.0.apk" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-              <span data-i18n="hero.download">立即下载</span>
-            </a>
-            <a class="btn btn-ghost btn-lg" href="#features" data-i18n="hero.learn">了解更多</a>
-          </div>
-          <ul class="hero-meta">
-            <li data-i18n="hero.meta1">Android 8.0+</li>
-            <li data-i18n="hero.meta2">免费使用</li>
-            <li data-i18n="hero.meta3">中 / EN / 日</li>
-          </ul>
+      <span class="hero-band band-a"></span>
+      <span class="hero-band band-b"></span>
+
+      <div class="hero-inner">
+        <div class="hero-logo">
+          <img src="assets/logo.svg" alt="Nexus">
         </div>
 
-        <!-- 手机模型 -->
-        <div class="hero-visual reveal">
-          <div class="phone-wrap">
-            <div class="float-chip chip-a">
-              <span class="chip-dot"></span>
-              <span data-i18n="chip.a">官方角色 · 持续更新</span>
-            </div>
-            <div class="float-chip chip-b">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <span data-i18n="chip.b">多人群聊剧场</span>
-            </div>
+        <h1 class="hero-title">
+          <span data-i18n="hero.title">角色扮演陪伴</span>
+          <span class="title-ai" data-i18n="hero.title.ai">AI</span>
+          <svg class="title-swoosh" viewBox="0 0 230 84" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#60A5FA" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#3B82F6"/>
+                <stop offset="1" stop-color="#1D4ED8"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 70c62-8 130-12 198-20" stroke="url(#swoosh)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M152 22c-9-9-6-21 5-21 6 0 10 5 12 9 2-4 6-9 12-9 11 0 14 12 5 21-5 5-13 9-17 13-4-4-12-8-17-13z" stroke="#3B82F6" stroke-width="5" stroke-linejoin="round"/>
+          </svg>
+        </h1>
 
-            <div class="phone">
-              <div class="phone-screen">
-                <div class="phone-status">
-                  <span>9:41</span>
-                  <span class="status-icons">
-                    <i></i><i></i><i></i>
-                  </span>
-                </div>
-                <div class="chat-top">
-                  <span class="chat-back">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
-                  </span>
-                  <div class="chat-person">
-                    <strong data-i18n="phone.name">沈知意</strong>
-                    <small data-i18n="phone.sub">在线 · 古风</small>
-                  </div>
-                  <span class="chat-more">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
-                  </span>
-                </div>
+        <p class="hero-sub" data-i18n="hero.sub">与心仪的角色聊天 · 沉浸式角色扮演 · 24 小时温暖陪伴</p>
 
-                <div class="chat-body">
-                  <div class="msg msg-char">
-                    <span class="msg-avatar"><img src="assets/char-shen.jpg" alt=""></span>
-                    <div class="msg-content">
-                      <p class="action" data-i18n="phone.msg1">（她放下手中的书卷，起身向你福了福身，声音轻得像落在水面上的花瓣）</p>
-                      <p class="bubble" data-i18n="phone.msg2">「是……借住的那位客人吧？屋里还温着茶，进来歇一歇吧。」</p>
-                      <p class="action" data-i18n="phone.msg3">（她侧身让开，耳尖微微泛红）</p>
-                    </div>
-                  </div>
-                  <div class="msg msg-me">
-                    <p class="bubble" data-i18n="phone.reply">多谢沈姑娘。</p>
-                  </div>
-                  <div class="typing"><span></span><span></span><span></span></div>
-                </div>
+        <div class="stage">
+          <!-- 两侧漂浮角色卡 -->
+          <div class="side-cards" aria-hidden="true">
+            <div class="side-card sc-1"><img src="assets/char-wenning.jpg" alt=""></div>
+            <div class="side-card sc-2"><img src="assets/char-gufeng.jpg" alt=""></div>
+            <div class="side-card sc-3"><img src="assets/char-campus.jpg" alt=""></div>
+            <div class="side-card sc-4"><img src="assets/char-scifi.jpg" alt=""></div>
+          </div>
 
-                <div class="chat-input">
-                  <span class="input-placeholder" data-i18n="phone.input">说点什么…</span>
-                  <span class="send-btn">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          <!-- 手机模型 -->
+          <div class="phone">
+            <span class="island"></span>
+            <div class="phone-screen">
+              <div class="statusbar">
+                <span>9:41</span>
+                <span class="status-right">
+                  <svg viewBox="0 0 18 12" width="15" height="10" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+                  <svg viewBox="0 0 24 18" width="15" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6.5a15 15 0 0 1 20 0"/><path d="M5.5 10.5a10 10 0 0 1 13 0"/><path d="M9 14.5a5 5 0 0 1 6 0"/><circle cx="12" cy="17.5" r="1" fill="currentColor" stroke="none"/></svg>
+                  <svg viewBox="0 0 26 12" width="22" height="10" fill="none"><rect x="0.8" y="0.8" width="21" height="10.4" rx="3" stroke="currentColor" stroke-width="1.4"/><rect x="2.8" y="2.8" width="17" height="6.4" rx="1.6" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor"/></svg>
+                </span>
+              </div>
+
+              <div class="profile">
+                <img src="assets/char-wenning.jpg" alt="">
+                <div class="profile-top">
+                  <span class="glass-icon">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                  </span>
+                  <span class="glass-icon">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg>
                   </span>
                 </div>
+                <div class="profile-overlay">
+                  <div class="profile-name">
+                    <span data-i18n="phone.name">温宁</span>
+                    <span class="ai-badge">AI</span>
+                  </div>
+                  <div class="profile-tags">
+                    <span data-i18n="phone.tag1">#温柔</span>
+                    <span data-i18n="phone.tag2">#恋爱</span>
+                    <span data-i18n="phone.tag3">#角色扮演</span>
+                  </div>
+                </div>
+                <span class="like-btn">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                </span>
+              </div>
+
+              <div class="chat">
+                <div class="msg-row char">
+                  <img class="avatar" src="assets/char-wenning.jpg" alt="">
+                  <div class="bubble" data-i18n="phone.msg1">这么晚还没休息？
+是在等我吗？😊</div>
+                </div>
+                <div class="msg-row me">
+                  <div class="bubble" data-i18n="phone.msg2">嗯...你终于回来了！</div>
+                </div>
+                <div class="msg-row char">
+                  <img class="avatar" src="assets/char-wenning.jpg" alt="">
+                  <div class="bubble" data-i18n="phone.msg3">抱歉，忙得有点久。
+不过现在，我的时间都属于你。
+要聊聊今天发生的事吗？</div>
+                </div>
+                <div class="msg-row char">
+                  <img class="avatar" src="assets/char-wenning.jpg" alt="">
+                  <div class="bubble typing"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+
+              <div class="inputbar">
+                <span class="plus">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                </span>
+                <span class="input" data-i18n="phone.input">和温宁聊聊...</span>
+                <span class="send">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </span>
               </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- 数据条 -->
-      <div class="container">
-        <div class="stats reveal">
-          <div class="stat">
-            <strong data-i18n="stat.1">官方角色持续上新</strong>
-          </div>
-          <div class="stat">
-            <strong data-i18n="stat.2">单聊 · 群聊双模式</strong>
-          </div>
-          <div class="stat">
-            <strong data-i18n="stat.3">多模型自由接入</strong>
-          </div>
-          <div class="stat">
-            <strong data-i18n="stat.4">中文 · EN · 日文</strong>
-          </div>
-        </div>
+        <a class="download-btn" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases/download/v2.6.0/Nexus-2.6.0.apk" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span data-i18n="hero.download">下载 App</span>
+        </a>
+        <p class="hero-note" data-i18n="hero.note">Android 8.0+ · v2.6.0 · 免费使用</p>
       </div>
     </section>
 
-    <!-- 功能 -->
-    <section class="section" id="features">
+    <!-- 角色 -->
+    <section class="section" id="characters">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow" data-i18n="features.label">核心体验</span>
-          <h2 data-i18n="features.title">为沉浸感而生的每一个细节</h2>
-          <p data-i18n="features.desc">从角色卡到群聊关系，从模型选择到界面语言，一切都为了让故事更自然。</p>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="chars.label">官方角色</span>
+          <h2 data-i18n="chars.title">遇见你的专属 AI 伙伴</h2>
+          <p data-i18n="chars.desc">古风、校园、奇幻、节日限定，更多角色持续上新。</p>
         </div>
 
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </span>
-            <h3 data-i18n="f1.title">沉浸式角色扮演</h3>
-            <p data-i18n="f1.desc">完整角色卡：背景、性格、场景、对话示例一应俱全，动作描写以浅灰斜体呈现，像在读一段真正发生的故事。</p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </span>
-            <h3 data-i18n="f2.title">多人群聊剧场</h3>
-            <p data-i18n="f2.desc">多角色同场演绎，一条消息触发一场好戏；支持 @ 必答与人物关系设定，让互动更有火花。</p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-            </span>
-            <h3 data-i18n="f3.title">关系与亲密度</h3>
-            <p data-i18n="f3.desc">设定角色与玩家、角色与角色之间的关系；随着对话深入，亲密度与语气一同成长。</p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-            </span>
-            <h3 data-i18n="f4.title">官方角色库</h3>
-            <p data-i18n="f4.desc">精选角色持续更新，免费一键开聊；也支持导入自己的角色卡，创造属于你的主角。</p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
-            </span>
-            <h3 data-i18n="f5.title">自定义模型</h3>
-            <p data-i18n="f5.desc">兼容主流 OpenAI 格式接口，内置默认模型开箱即用，也可填入自己的密钥自由切换。</p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </span>
-            <h3 data-i18n="f6.title">内置浏览器与活动</h3>
-            <p data-i18n="f6.desc">活动页、角色上新与群聊推荐在应用内直达，不用跳出应用，体验一气呵成。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 应用内一瞥 -->
-    <section class="section section-tinted" id="showcase">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow" data-i18n="showcase.label">应用内一瞥</span>
-          <h2 data-i18n="showcase.title">精彩，正在发生</h2>
-          <p data-i18n="showcase.desc">官方群聊、新角色与活动推荐，打开应用就能遇见。</p>
-        </div>
-
-        <div class="showcase-grid">
-          <figure class="showcase-card reveal">
-            <div class="showcase-img">
-              <img src="assets/banner-1.jpg" alt="宫宴之夜">
+        <div class="character-grid">
+          <article class="character-card">
+            <div class="character-img"><img src="assets/char-wenning.jpg" alt="温宁"></div>
+            <div class="character-meta">
+              <strong data-i18n="c1.name">温宁</strong>
+              <span data-i18n="c1.role">圣诞限定 · 温柔陪伴</span>
+              <div class="character-tags">
+                <em data-i18n="c1.tag1">#圣诞</em>
+                <em data-i18n="c1.tag2">#温柔</em>
+                <em data-i18n="c1.tag3">#恋爱</em>
+              </div>
             </div>
-            <figcaption data-i18n="showcase.1">官方群聊 · 宫宴之夜</figcaption>
-          </figure>
-          <figure class="showcase-card reveal">
-            <div class="showcase-img">
-              <img src="assets/banner-2.jpg" alt="新角色 朱樾煊">
-            </div>
-            <figcaption data-i18n="showcase.2">新角色上架 · 朱樾煊</figcaption>
-          </figure>
-          <figure class="showcase-card reveal">
-            <div class="showcase-img">
-              <img src="assets/banner-3.jpg" alt="活动页示例">
-            </div>
-            <figcaption data-i18n="showcase.3">活动页 · 应用内打开</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+          </article>
 
-    <!-- 推荐角色 -->
-    <section class="section" id="character">
-      <div class="container">
-        <div class="character-card reveal">
-          <div class="character-photo">
-            <img src="assets/char-shen.jpg" alt="沈知意">
-            <div class="character-badge">
-              <span class="badge-dot"></span>
-              <span data-i18n="char.badge">官方角色</span>
+          <article class="character-card">
+            <div class="character-img"><img src="assets/char-gufeng.jpg" alt="沈知意"></div>
+            <div class="character-meta">
+              <strong data-i18n="c2.name">沈知意</strong>
+              <span data-i18n="c2.role">江南沈氏嫡女 · 古风</span>
+              <div class="character-tags">
+                <em data-i18n="c2.tag1">#古风</em>
+                <em data-i18n="c2.tag2">#大家闺秀</em>
+                <em data-i18n="c2.tag3">#治愈</em>
+              </div>
             </div>
-          </div>
-          <div class="character-info">
-            <span class="eyebrow" data-i18n="char.label">本周推荐角色</span>
-            <h2>
-              <span data-i18n="char.name">沈知意</span>
-              <small data-i18n="char.role">江南沈氏嫡女 · 古风</small>
-            </h2>
-            <blockquote data-i18n="char.quote">「屋里还温着茶，进来歇一歇吧。」</blockquote>
-            <p data-i18n="char.desc">她性情温柔沉静，习惯在临水的窗边读书看雨。作为借住在沈宅的远亲，你的到来，让这个安静的午后有了不一样的温度。</p>
-            <div class="tag-row">
-              <span class="tag" data-i18n="char.tag1">古风</span>
-              <span class="tag" data-i18n="char.tag2">大家闺秀</span>
-              <span class="tag" data-i18n="char.tag3">温柔</span>
-              <span class="tag" data-i18n="char.tag4">治愈</span>
-              <span class="tag" data-i18n="char.tag5">江南</span>
-              <span class="tag" data-i18n="char.tag6">恋爱</span>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img"><img src="assets/char-campus.jpg" alt="苏念"></div>
+            <div class="character-meta">
+              <strong data-i18n="c3.name">苏念</strong>
+              <span data-i18n="c3.role">校园 · 艺术系少女</span>
+              <div class="character-tags">
+                <em data-i18n="c3.tag1">#校园</em>
+                <em data-i18n="c3.tag2">#艺术</em>
+                <em data-i18n="c3.tag3">#温柔</em>
+              </div>
             </div>
-            <a class="btn btn-primary" href="#download" data-i18n="char.cta">在应用内遇见她</a>
-          </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img"><img src="assets/char-scifi.jpg" alt="星野"></div>
+            <div class="character-meta">
+              <strong data-i18n="c4.name">星野</strong>
+              <span data-i18n="c4.role">星海彼端 · 奇幻</span>
+              <div class="character-tags">
+                <em data-i18n="c4.tag1">#奇幻</em>
+                <em data-i18n="c4.tag2">#星空</em>
+                <em data-i18n="c4.tag3">#治愈</em>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- 下载 -->
-    <section class="section" id="download">
+    <section class="section download-section" id="download">
       <div class="container">
-        <div class="download-panel reveal">
-          <div class="download-text">
-            <span class="eyebrow light" data-i18n="dl.label">现在开始</span>
-            <h2 data-i18n="dl.title">把故事装进口袋</h2>
-            <p data-i18n="dl.desc">下载 Nexus，开启你的第一段角色扮演。安装包约 12 MB，支持 Android 8.0 及以上。</p>
-            <div class="download-actions">
-              <a class="btn btn-white btn-lg" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases/download/v2.6.0/Nexus-2.6.0.apk" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-                <span data-i18n="dl.btn">下载 APK</span>
-              </a>
-              <a class="btn btn-outline-light btn-lg" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases" target="_blank" rel="noopener" data-i18n="dl.btn2">历史版本</a>
-            </div>
-            <p class="download-note" data-i18n="dl.note">当前版本 v2.6.0 · 安装时请允许「未知来源应用」</p>
+        <div class="download-panel">
+          <span class="panel-ring ring-1"></span>
+          <span class="panel-ring ring-2"></span>
+          <div class="download-icon">
+            <img src="assets/logo.svg" alt="Nexus">
           </div>
-          <div class="download-mark">
-            <span class="mark-ring mark-ring-1"></span>
-            <span class="mark-ring mark-ring-2"></span>
-            <img src="assets/logo.png" alt="Nexus">
+          <span class="eyebrow light" data-i18n="dl.label">立即下载</span>
+          <h2 data-i18n="dl.title">把专属陪伴装进口袋</h2>
+          <p data-i18n="dl.desc">下载 Nexus，与心仪的角色开始一段沉浸式对话。安装包约 12 MB，支持 Android 8.0 及以上。</p>
+          <div class="download-actions">
+            <a class="btn btn-white btn-lg" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases/download/v2.6.0/Nexus-2.6.0.apk" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              <span data-i18n="dl.btn">下载 APK</span>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases" target="_blank" rel="noopener" data-i18n="dl.btn2">历史版本</a>
           </div>
+          <p class="download-note" data-i18n="dl.note">当前版本 v2.6.0 · 安装时请允许「未知来源应用」</p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 页脚 -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark small"><img src="assets/logo.png" alt="Nexus"></span>
+        <img src="assets/logo.svg" alt="">
         <div>
           <strong>Nexus 幻境</strong>
-          <p data-i18n="footer.tagline">沉浸式 AI 角色扮演聊天</p>
+          <p data-i18n="footer.tagline">角色扮演陪伴 AI · 24 小时温暖陪伴</p>
         </div>
       </div>
       <div class="footer-links">
