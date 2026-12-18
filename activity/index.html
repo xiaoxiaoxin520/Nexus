@@ -12,12 +12,27 @@
       box-sizing: border-box;
     }
 
-    body {
+    html {
+      background-color: #eeddd2;
+    }
+
+    /* 背景单独用 fixed 定位层：Android WebView 不支持 background-attachment: fixed，会直接不画背景图 */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
       background-image: url('assets/sdj.jpg');
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      background-attachment: fixed;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    body {
       font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
       line-height: 1.5;
       min-height: 100vh;
