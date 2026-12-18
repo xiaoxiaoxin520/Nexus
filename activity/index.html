@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>圣诞节角色上新</title>
+  <style>
+    /* 基础重置 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-image: url('assets/sdj.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    /* 右上角语言切换 —— 更紧凑 */
+    .lang-switch {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      display: flex;
+      gap: 0.25rem;
+      padding: 0.25rem;
+      background-color: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      z-index: 10;
+    }
+
+    .lang-btn {
+      padding: 0.2rem 0.5rem;
+      background-color: transparent;
+      color: rgba(255, 255, 255, 0.9);
+      border: none;
+      border-radius: 5px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .lang-btn:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .lang-btn.active {
+      background-color: #3b82f6;
+      color: #ffffff;
+    }
+
+    /* 顶部品牌区 */
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      transform: translateX(-12px);
+    }
+
+    .logo {
+      width: 32px;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .brand-text {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.02em;
+    }
+
+    /* 卡片容器 */
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      width: 100%;
+      max-width: 640px;
+    }
+
+    .card {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+      background-color: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      min-height: 160px;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .card-photo {
+      width: 140px;
+      height: auto;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    /* 内容区撑满卡片高度，按钮自然被推到底部 */
+    .card-content {
+      flex: 1;
+      min-height: 100%;
+      padding: 1.5rem;
+      border-left: 1px solid rgba(255, 255, 255, 0.5);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+      margin-bottom: 0.75rem;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.6;
+    }
+
+    /* 底部操作区：用 margin-top:auto 推到底部，并在剩余空间里垂直居中 */
+    .card-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: auto;           /* 推到底部 */
+      padding-top: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    /* 固定宽度按钮 */
+    .card-actions .card-btn {
+      width: 128px;
+      height: 34px;
+      padding: 0;
+      background-color: #3b82f6;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex: 0 0 128px;
+      text-align: center;
+      line-height: 34px;
+      overflow: hidden;
+      white-space: nowrap;
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card-actions .card-btn:hover {
+      background-color: #2563eb;
+      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+    }
+
+    /* 没唤起 App 时的兜底提示 */
+    .install-tip {
+      position: fixed;
+      left: 50%;
+      bottom: 1.5rem;
+      transform: translateX(-50%);
+      max-width: 90vw;
+      padding: 0.7rem 1rem;
+      background-color: rgba(17, 24, 39, 0.92);
+      color: #ffffff;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      border-radius: 10px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+      z-index: 20;
+      text-align: center;
+    }
+
+    .install-tip a {
+      color: #93c5fd;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- 右上角语言切换 -->
+  <div class="lang-switch">
+    <button class="lang-btn active" type="button" data-lang="zh">中</button>
+    <button class="lang-btn" type="button" data-lang="en">EN</button>
+    <button class="lang-btn" type="button" data-lang="ja">日</button>
+  </div>
+
+  <!-- 顶部品牌区 -->
+  <div class="brand">
+    <img class="logo" src="logo.png" alt="Logo">
+    <span class="brand-text">Nexus</span>
+  </div>
+
+  <div class="card-list">
+    <!-- 卡片 1 -->
+    <div class="card">
+      <img class="card-photo" src="assets/1.jpg" alt="照片 1">
+      <div class="card-content">
+        <h2 class="card-title" data-i18n="c1_title">温宁</h2>
+        <p class="card-desc" data-i18n="c1_desc">“啊，抱歉，我们已经..”</p>
+        <div class="card-actions">
+          <button class="card-btn" type="button" data-i18n="btn_chat" data-character="温宁">去聊天</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 卡片 2 -->
+    <div class="card">
+      <img class="card-photo" src="assets/2.jpg" alt="照片 2">
+      <div class="card-content">
+        <h2 class="card-title" data-i18n="c2_title">江莱</h2>
+        <p class="card-desc" data-i18n="c2_desc">“来得正好。”</p>
+        <div class="card-actions">
+          <button class="card-btn" type="button" data-i18n="btn_chat" data-character="江莱">去聊天</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 卡片 3 -->
+    <div class="card">
+      <img class="card-photo" src="assets/3.jpg" alt="照片 3">
+      <div class="card-content">
+        <h2 class="card-title" data-i18n="c3_title">许砚</h2>
+        <p class="card-desc" data-i18n="c3_desc">“放那儿。...”</p>
+        <div class="card-actions">
+          <button class="card-btn" type="button" data-i18n="btn_chat" data-character="许砚">去聊天</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 点击后的状态提示 / 没唤起 App 时的兜底 -->
+  <div id="install-tip" class="install-tip" hidden>
+    <span id="install-tip-text">正在打开 Nexus…</span>
+    <a id="install-tip-link" href="https://gitee.com/flash-tour-studio_0/app-project-integration/releases/download/v2.6.5/Nexus-2.6.5.apk" hidden>下载 Nexus 2.6.5</a>
+  </div>
+
+  <script>
+    const i18n = {
+      zh: {
+        c1_title: '温宁',
+        c1_desc: '“啊，抱歉，我们已经..”',
+        c2_title: '江莱',
+        c2_desc: '“来得正好。”',
+        c3_title: '许砚',
+        c3_desc: '“放那儿。...”',
+        btn_chat: '去聊天'
+      },
+      en: {
+        c1_title: 'Wen Ning',
+        c1_desc: '"Ah, sorry, we already..."',
+        c2_title: 'Jiang Lai',
+        c2_desc: '"Right on time."',
+        c3_title: 'Xu Yan',
+        c3_desc: '"Put it there..."',
+        btn_chat: 'Chat'
+      },
+      ja: {
+        c1_title: '温寧',
+        c1_desc: '「あ、すみません、もう…」',
+        c2_title: '江莱',
+        c2_desc: '「ちょうどいいところに。」',
+        c3_title: '許硯',
+        c3_desc: '「そこに置いて…」',
+        btn_chat: 'チャット'
+      }
+    };
+
+    function applyLang(lang) {
+      const dict = i18n[lang] || i18n.zh;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+      document.documentElement.lang = lang;
+    }
+
+    const langBtns = document.querySelectorAll('.lang-btn');
+    langBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        langBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyLang(btn.dataset.lang);
+      });
+    });
+
+    /* 去聊天：唤起应用内的对应角色聊天（nexus://chat/角色名） */
+    const CHAT_SCHEME = 'nexus://chat/';
+    const tip = document.getElementById('install-tip');
+    const tipText = document.getElementById('install-tip-text');
+    const tipLink = document.getElementById('install-tip-link');
+
+    function openChat(name) {
+      if (!name) return;
+      let leftPage = false;
+      const markLeft = () => { leftPage = true; };
+      document.addEventListener('visibilitychange', markLeft);
+      window.addEventListener('pagehide', markLeft, { once: true });
+
+      // 先给出「正在打开」反馈，避免用户以为按钮没反应
+      tipText.textContent = '正在打开 Nexus…';
+      tipLink.hidden = true;
+      tip.hidden = false;
+
+      setTimeout(() => {
+        if (!leftPage) {
+          tipText.textContent = '没有唤起 Nexus？请用系统浏览器打开本页，或安装最新版本。';
+          tipLink.hidden = false;
+        }
+      }, 1800);
+      setTimeout(() => {
+        tip.hidden = true;
+        document.removeEventListener('visibilitychange', markLeft);
+      }, 8000);
+
+      window.location.href = CHAT_SCHEME + encodeURIComponent(name);
+    }
+
+    document.querySelectorAll('.card-btn[data-character]').forEach(btn => {
+      btn.addEventListener('click', () => openChat(btn.dataset.character));
+    });
+
+    applyLang('zh');
+  </script>
+</body>
+</html>
