@@ -87,8 +87,8 @@
       "notice.penalty.i2": "警告提醒：首次轻微违规将收到提示，请及时调整内容。",
       "notice.penalty.i3": "限制或封禁：多次违规或严重违规，将限制聊天功能直至永久封禁。",
       "notice.contact.title": "举报与违规反馈",
-      "notice.contact.desc": "发现违规内容或账号，欢迎通过 GitHub Issues 向我们反馈，我们会尽快处理。",
-      "notice.contact.btn": "前往 GitHub 反馈",
+      "notice.contact.desc": "发现违规内容或账号，欢迎通过邮箱向我们反馈，我们会尽快处理。",
+      "notice.contact.btn": "发送邮件反馈",
       "notice.link": "平台规范"
     },
 
@@ -179,8 +179,8 @@
       "notice.penalty.i2": "Warning: first minor violations receive a notice asking you to adjust the content.",
       "notice.penalty.i3": "Restriction or ban: repeated or serious violations lead to chat restrictions up to a permanent ban.",
       "notice.contact.title": "Report & Feedback",
-      "notice.contact.desc": "If you find violating content or accounts, let us know via GitHub Issues and we will handle it as soon as possible.",
-      "notice.contact.btn": "Report on GitHub",
+      "notice.contact.desc": "If you find violating content or accounts, let us know via email and we will handle it as soon as possible.",
+      "notice.contact.btn": "Report by Email",
       "notice.link": "Platform Rules"
     },
 
@@ -271,8 +271,8 @@
       "notice.penalty.i2": "警告：最初の軽度な違反では注意の通知をお送りします。",
       "notice.penalty.i3": "制限・停止：度重なる違反や重大な違反は、チャット機能の制限から永久停止まで対象となります。",
       "notice.contact.title": "通報とお問い合わせ",
-      "notice.contact.desc": "違反コンテンツやアカウントを見つけた場合は、GitHub Issues よりご連絡ください。速やかに対応します。",
-      "notice.contact.btn": "GitHub で通報する",
+      "notice.contact.desc": "違反コンテンツやアカウントを見つけた場合は、メールにてご連絡ください。速やかに対応します。",
+      "notice.contact.btn": "メールで通報する",
       "notice.link": "プラットフォーム規範"
     }
   };
