@@ -1,196 +1,89 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FFFFFF">
-  <meta name="description" content="Nexus 幻境隐私政策（Privacy Policy）：本应用如何收集、使用、存储和保护你的信息。">
-  <meta name="robots" content="index,follow">
-  <title>隐私政策 · Nexus 幻境</title>
-  <link rel="canonical" href="https://xiaoxiaoxin520.github.io/Nexus/privacy.html">
-  <link rel="icon" type="image/png" href="assets/logo.png">
-  <link rel="stylesheet" href="css/style.css">
-  <style>
-    .legal-page { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
-    .legal-page h1 { font-size: 28px; margin: 0 0 8px; color: #1E2A45; }
-    .legal-page .legal-meta { color: #8A909C; font-size: 13px; margin: 0 0 28px; }
-    .legal-lang-block { background: #fff; border: 1px solid #eef1f7; border-radius: 18px; padding: 28px 26px; margin: 0 0 28px; box-shadow: 0 10px 30px rgba(20, 30, 80, 0.04); }
-    .legal-lang-block h2 { font-size: 20px; color: #1E2A45; margin: 0 0 18px; }
-    .legal-lang-block h3 { font-size: 15px; color: #2D3A55; margin: 22px 0 8px; }
-    .legal-lang-block p { color: #4A5264; line-height: 1.8; font-size: 14px; margin: 8px 0; }
-    .legal-lang-block ul, .legal-lang-block ol { color: #4A5264; line-height: 1.8; font-size: 14px; margin: 8px 0 8px 20px; padding: 0; }
-    .legal-divider { text-align: center; color: #B4BAC7; letter-spacing: 6px; margin: 30px 0; }
-    .legal-footer-links { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; padding: 0 20px 40px; }
-    .legal-footer-links a { color: #3D68F2; text-decoration: none; font-size: 14px; }
-    .legal-footer-links a:hover { text-decoration: underline; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nexus 幻境隐私政策：说明应用收集哪些数据、如何使用、如何删除。">
+<title>隐私政策 · Nexus 幻境</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.8;
+    color: #2b2b33;
+    background: #faf8f6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .card { background: #fff; border-radius: 16px; padding: 40px 36px; box-shadow: 0 8px 32px rgba(0,0,0,.06); }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .meta { color: #8a8a96; font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 17px; margin: 32px 0 10px; padding-left: 10px; border-left: 3px solid #c9a86a; }
+  p, li { font-size: 14.5px; color: #4a4a55; }
+  ul { padding-left: 22px; }
+  a { color: #a8823c; }
+  .en { margin-top: 36px; padding-top: 24px; border-top: 1px dashed #e3ded6; }
+  .en p, .en li { font-size: 13.5px; color: #6b6b76; }
+  .back { display: inline-block; margin-top: 28px; font-size: 14px; text-decoration: none; }
+  @media (max-width: 520px) { .card { padding: 28px 20px; } body { padding-top: 20px; } }
+</style>
 </head>
-<body data-page="legal">
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Nexus 幻境 · 隐私政策</h1>
+    <div class="meta">最后更新：2026 年 12 月 23 日</div>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Nexus">
-        <img src="assets/logo.png" alt="">
-        <span>Nexus<em>幻境</em></span>
-      </a>
+    <p>本政策说明 Nexus 幻境（以下简称「本应用」）如何处理你的信息。本应用是一款角色扮演聊天工具，没有账号体系，也不设自建服务器留存你的聊天记录。</p>
+
+    <h2>一、我们处理哪些信息</h2>
+    <ul>
+      <li>你在应用内主动输入的内容：聊天消息、角色卡设定、昵称与个人设定。</li>
+      <li>你添加的模型配置：API 地址、模型名称、API 密钥。</li>
+      <li>以上信息默认只保存在你的设备本地（应用私有目录）。</li>
+    </ul>
+
+    <h2>二、信息如何被使用</h2>
+    <ul>
+      <li>为了生成回复，你发送的聊天内容会传输到你配置的 AI 模型服务商（默认随想 AI，若你自行配置则为你填写的服务商）。</li>
+      <li>为过滤违规内容，发送前的文本会传送到敏感词检测服务 uapis.cn 做安全检查。</li>
+      <li>角色库与版本更新通过 GitHub 公共仓库读取，不包含你的个人信息。</li>
+      <li>我们不会把你的聊天内容上传到自建服务器，也不会用于训练模型。</li>
+    </ul>
+
+    <h2>三、我们不收集的信息</h2>
+    <ul>
+      <li>手机号、邮箱、通讯录、相册、精确位置、设备唯一标识。</li>
+      <li>本应用不申请上述权限，也没有注册登录流程。</li>
+    </ul>
+
+    <h2>四、存储与删除</h2>
+    <ul>
+      <li>所有数据存储在设备本地，卸载应用即全部删除。</li>
+      <li>你也可以在应用内删除单个角色、对话或清空全部数据。</li>
+    </ul>
+
+    <h2>五、第三方服务</h2>
+    <ul>
+      <li>AI 模型服务：由你选择或默认提供，受其自身隐私政策约束。</li>
+      <li>uapis.cn：仅用于敏感词检测，不保存对话内容用于其他用途。</li>
+      <li>GitHub：提供官方角色库与版本更新文件。</li>
+    </ul>
+
+    <h2>六、未成年人</h2>
+    <p>本应用面向 18 周岁以上用户。应用内所有角色均为虚构成年人，不提供面向未成年人的内容。</p>
+
+    <h2>七、政策更新与联系</h2>
+    <p>政策如有变更，会在本页面更新并标注日期。如有疑问，可通过应用商店页面的开发者联系方式与我们联系。</p>
+    <a class="back" href="./">← 返回官网首页</a>
+
+    <div class="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>Nexus is a role-play chat app with no account system and no self-hosted server storing your chats. Your messages, character cards and model settings are stored locally on your device. To generate replies, your message text is sent to the AI provider you configure (Sui-Xiang AI by default) and to uapis.cn for profanity screening. Official characters and updates are fetched from a public GitHub repository. We do not collect phone numbers, contacts, photos, precise location or device identifiers. Uninstalling the app deletes all local data. The app is intended for users aged 18 and over; all characters are fictional adults.</p>
     </div>
-  </header>
-
-  <main class="legal-page">
-    <h1>隐私政策</h1>
-    <p class="legal-meta">Privacy Policy · 更新日期：2026 年 12 月 19 日 · Last updated: December 19, 2026</p>
-
-    <section class="legal-lang-block">
-      <h2>Nexus Privacy Policy</h2>
-      <p><strong>Last updated: December 19, 2026</strong></p>
-      <p>We take your privacy seriously. This policy explains how the app handles your information. Please read it before use.</p>
-
-      <h3>1. Information We Collect</h3>
-      <p>The app has no dedicated backend server and does not upload your data to the developer's servers. The following stays on your device only:</p>
-      <ol>
-        <li>character cards you create or save (name, avatar, persona, greeting, etc.);</li>
-        <li>your chat history, affinity and usage statistics;</li>
-        <li>your app settings (nickname, signature, avatar, cover, interface preferences);</li>
-        <li>model service information you configure (endpoint, model name, API key).</li>
-      </ol>
-
-      <h3>2. Storage</h3>
-      <ol>
-        <li>The data above is stored in the app's private directory and is removed when the app is uninstalled.</li>
-        <li>You may export a backup file anytime under Settings &gt; Backup. You are responsible for where it is stored and how it is protected.</li>
-      </ol>
-
-      <h3>3. Use of Information</h3>
-      <ol>
-        <li>Local data is used only to provide app features such as showing characters, restoring chats and counting usage.</li>
-        <li>We do not read, upload, analyze or sell your local data to any third party.</li>
-      </ol>
-
-      <h3>4. Third-Party Services and Data Sharing</h3>
-      <p>To provide features, the app accesses the following third-party services when necessary:</p>
-      <ol>
-        <li><strong>AI model services:</strong> when you send a message, the conversation is sent to the provider you selected to generate a reply — the built-in official model (provided by third-party AI interfaces) or your own configured endpoint. Their privacy policy governs their processing.</li>
-        <li><strong>Content safety review:</strong> before a message is sent, its text is submitted to a third-party online content-safety review service to filter prohibited content.</li>
-        <li><strong>GitHub code hosting:</strong> on launch and when opening the Discover page, the app reads the public official character library and update information from a public repository. Only public files are fetched; no personal information is uploaded.</li>
-        <li><strong>System sharing:</strong> when you use Feedback, your feedback is sent through the app you choose. Whether to send it is up to you.</li>
-      </ol>
-
-      <h3>5. Permissions</h3>
-      <ol>
-        <li><strong>Network:</strong> used for model requests and fetching official characters and update information.</li>
-        <li><strong>Install apps:</strong> used only after you tap update and confirm, to install the new version package.</li>
-        <li><strong>Photos:</strong> used only when you choose an avatar, cover or image. Images stay on your device.</li>
-      </ol>
-
-      <h3>6. Data Security</h3>
-      <ol>
-        <li>The app does not collect your contacts, messages, location or call logs in the background.</li>
-        <li>API keys are stored in the app's private directory. Note that any key stored on a device can potentially be extracted; we recommend using a key with limited permissions.</li>
-      </ol>
-
-      <h3>7. Your Rights</h3>
-      <ol>
-        <li>You may view, edit and delete characters and conversations on your device at any time.</li>
-        <li>You may delete single messages or whole conversations, or uninstall the app to remove all local data.</li>
-        <li>You may stop using the app at any time without any request.</li>
-      </ol>
-
-      <h3>8. Adults Only</h3>
-      <ol>
-        <li>This app is intended solely for users aged 18 or older. The app verifies your age before first use and blocks access for anyone under 18.</li>
-        <li>We do not knowingly collect or store personal information from minors. If you are under 18, please do not use the app.</li>
-      </ol>
-
-      <h3>9. Policy Updates</h3>
-      <p>Updates to this policy are shown in the app. The latest version is always available under Settings &gt; Privacy Policy.</p>
-
-      <h3>10. Contact</h3>
-      <p>If you have questions about this policy, reach us via Settings &gt; Feedback, or email us at NexusInteractive2026@outlook.com.</p>
-    </section>
-
-    <div class="legal-divider">···</div>
-
-    <section class="legal-lang-block">
-      <h2>幻境（Nexus）隐私政策</h2>
-      <p><strong>更新日期：2026 年 12 月 19 日</strong></p>
-      <p>我们非常重视你的隐私。本政策说明本应用如何处理你的信息，请在使用前仔细阅读。</p>
-
-      <h3>一、我们收集的信息</h3>
-      <p>本应用不设自有服务端，不会把你的数据上传到开发者的服务器。以下信息仅保存在你的设备本地：</p>
-      <ol>
-        <li>你创建或收藏的角色卡（名称、头像、人设、开场白等）；</li>
-        <li>你的对话记录、亲密度与使用统计；</li>
-        <li>你的应用设置（昵称、签名、头像、封面、界面偏好）；</li>
-        <li>你自行配置的模型服务信息（接口地址、模型名称、API Key）。</li>
-      </ol>
-
-      <h3>二、信息的存储</h3>
-      <ol>
-        <li>上述数据保存在应用私有目录中，卸载应用会一并删除。</li>
-        <li>你可随时在「设置 → 数据备份」中导出备份文件，备份文件的存放位置与安全由你自行负责。</li>
-      </ol>
-
-      <h3>三、信息的使用</h3>
-      <ol>
-        <li>本地数据仅用于向你展示角色、恢复对话、统计使用情况等本应用功能。</li>
-        <li>我们不会读取、上传、分析或向任何第三方出售你的本地数据。</li>
-      </ol>
-
-      <h3>四、第三方服务与数据共享</h3>
-      <p>为提供功能，本应用会在必要时访问以下第三方服务：</p>
-      <ol>
-        <li><strong>AI 模型服务：</strong>当你发送消息时，对话内容会被发送至你选择的模型服务商接口（内置官方模型由第三方 AI 接口提供，或你自配的接口），用于生成回复。具体处理规则以该服务商的隐私政策为准。</li>
-        <li><strong>内容安全检测：</strong>消息发送前，其文本会提交至第三方在线内容安全检测服务，用于拦截违规内容。</li>
-        <li><strong>GitHub 代码托管：</strong>应用启动与打开发现页时，会从公开仓库读取官方角色库与版本更新信息，仅获取公开文件，不上传你的个人信息。</li>
-        <li><strong>系统分享：</strong>当你主动使用「意见反馈」时，反馈内容会通过你选择的系统应用发送，是否发送由你决定。</li>
-      </ol>
-
-      <h3>五、权限说明</h3>
-      <ol>
-        <li><strong>网络权限：</strong>用于请求模型接口、获取官方角色与版本信息。</li>
-        <li><strong>安装应用权限：</strong>仅在你点击更新并确认后，用于安装新版本安装包。</li>
-        <li><strong>相册访问：</strong>仅在你主动更换头像、封面或导入图片时使用，图片仅保存在本地。</li>
-      </ol>
-
-      <h3>六、数据安全</h3>
-      <ol>
-        <li>本应用不会在后台收集通讯录、短信、位置、通话记录等信息。</li>
-        <li>API Key 保存在应用私有目录，但请知悉：任何存储在本地的密钥都存在被提取的可能，建议使用权限受限的密钥。</li>
-      </ol>
-
-      <h3>七、你的权利</h3>
-      <ol>
-        <li>你可以随时查看、修改、删除本机中的角色与对话。</li>
-        <li>你可以通过「清空对话」「删除对话」删除单条或整段记录，通过卸载应用删除全部本地数据。</li>
-        <li>你可以随时停止使用本应用，无需额外申请。</li>
-      </ol>
-
-      <h3>八、仅限成年人使用</h3>
-      <ol>
-        <li>本应用仅面向年满 18 周岁的成年人，首次使用前会进行年龄核验，未满 18 周岁将无法进入。</li>
-        <li>我们不会在明知的情况下收集未成年人的个人信息；如你未满 18 周岁，请勿使用本应用。</li>
-      </ol>
-
-      <h3>九、政策更新</h3>
-      <p>本政策更新后会在应用内展示，你可在「设置 → 隐私政策」中随时查看最新版本。</p>
-
-      <h3>十、联系我们</h3>
-      <p>如对本政策有任何疑问，可通过「设置 → 意见反馈」联系我们，或发送邮件至：NexusInteractive2026@outlook.com。</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="legal-footer-links">
-      <a href="index.html">首页</a>
-      <a href="terms.html">用户协议</a>
-      <a href="notice.html">平台规范</a>
-      <a href="https://github.com/xiaoxiaoxin520/Nexus" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <div class="container footer-bottom">
-      <span>© 2026 Nexus · 幻境</span>
-      <span>保留所有权利</span>
-    </div>
-  </footer>
-
+  </div>
+</div>
 </body>
 </html>
